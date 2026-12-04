@@ -1,0 +1,13 @@
+{
+  "sha": "45bd6176d90fb5e856fa9ffb09c58c3a1d5182f3",
+  "tree": [
+    {
+      "path": "mainboard/mainboard.kicad_pcb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79cc8f29675bda3123ebb5426f4a63a34b2fee93",
+      "size": 3991890,
+      "url": "https://api.github.com/repos/embedconsult/quadesc/git/blobs/79cc8f29675bda3123ebb5426f4a63a34b2fee93"
+    }
+  ]
+}
